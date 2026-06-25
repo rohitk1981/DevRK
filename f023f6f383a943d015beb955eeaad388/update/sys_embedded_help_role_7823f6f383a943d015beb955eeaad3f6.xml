@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1559111_rohit_k.admin" name="x_1559111_rohit_k.admin">b423f6f383a943d015beb955eeaad3f1</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 07:26:22</sys_created_on>
+        <sys_id>7823f6f383a943d015beb955eeaad3f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>b423f6f383a943d015beb955eeaad3f1</sys_name>
+        <sys_package display_value="Rohit K " source="x_1559111_rohit_k">f023f6f383a943d015beb955eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Rohit K ">f023f6f383a943d015beb955eeaad388</sys_scope>
+        <sys_update_name>sys_embedded_help_role_7823f6f383a943d015beb955eeaad3f6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 07:26:22</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

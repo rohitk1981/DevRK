@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0983763783a943d015beb955eeaad32a" label="Employee Data" max_length="40" name="x_1559111_rohit_k_employee_data" type="collection">
+        <element label="Employee Name" max_length="40" name="employee_name" type="string"/>
+        <element label="Employee ID" max_length="40" name="employee_id" type="string"/>
+    </element>
+</database>
